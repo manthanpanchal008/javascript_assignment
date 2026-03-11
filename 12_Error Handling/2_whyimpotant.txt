@@ -1,0 +1,11 @@
+Question 2: Why error handling is important
+
+Error handling:
+
+Prevents application crashes
+
+Improves user experience
+
+Helps debugging
+
+Maintains program stability

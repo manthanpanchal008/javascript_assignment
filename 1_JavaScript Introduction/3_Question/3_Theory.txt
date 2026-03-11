@@ -1,0 +1,5 @@
+Question 3: Discuss the use of <script> tag in HTML.
+
+The <script> tag is used to add JavaScript code inside an HTML page.
+
+It allows browsers to execute JavaScript.
